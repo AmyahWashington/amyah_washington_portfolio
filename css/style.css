@@ -1,0 +1,290 @@
+/* body{
+    background-color:#1c1d21;
+    color: white;
+}
+
+header{
+    background-color: #4D3A81;
+    text-align:center;
+    color:white;
+    padding:6px;
+    margin: 1%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+}
+
+
+.flex-container{
+    display: flex;
+    padding: 50px;
+    font-size: x-large;
+    justify-content: space-evenly;
+    border-radius: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-style:solid;
+}
+.flex-container > div.bio{
+    width:50%;
+  }
+
+.flex-container > div > img{
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.grid-containerA{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1px;
+}
+.grid-containerA > section {
+    padding: 20px;
+    font-size:x-large;
+    border-radius:20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-style:solid;
+    margin: 10px;
+    text-align: center;
+    gap:1px;
+}
+.grid-containerB {
+    display :grid;
+    grid-template-columns: auto auto;
+    padding:10px;
+    margin: 1px;
+    border-radius:20px;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ .grid-containerB >div1, .grid-containerB >div2{
+    border-style:solid;
+    padding:10px;
+    border-radius: 20px;
+    text-align: center;
+    margin:10px;
+    font-size:xx-large;
+   
+}
+
+.disclaimer{
+    color: white;
+    text-align: center;
+    margin-top:20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+button{
+    background-color: #9b00e8;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: large;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: #7a00b2;
+}
+a{
+    color: white;
+}
+ */
+
+ * {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #14151b;
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(155, 0, 232, 0.25), transparent 42%),
+        radial-gradient(circle at 85% 30%, rgba(77, 58, 129, 0.35), transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(124, 58, 237, 0.2), transparent 50%);
+    background-attachment: fixed;
+    color: #f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 16px 16px 40px;
+    line-height: 1.65;
+}
+
+header {
+    background: linear-gradient(135deg, rgba(77, 58, 129, 0.65), rgba(56, 40, 97, 0.45));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    text-align: center;
+    color: #ffffff;
+    padding: 16px 24px;
+    margin: 20px auto;
+    max-width: 1160px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 36px;
+    padding: clamp(24px, 4vw, 48px);
+    margin: 0 auto 24px;
+    max-width: 1160px;
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    justify-content: space-evenly;
+    border-radius: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.flex-container:hover {
+    border-color: rgba(216, 180, 254, 0.35);
+}
+
+.flex-container > div.bio {
+    flex: 1 1 320px;
+    width: auto;
+    max-width: 600px;
+}
+
+.flex-container > div > img {
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid rgba(216, 180, 254, 0.45);
+    box-shadow: 0 12px 32px rgba(77, 58, 129, 0.45);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flex-container > div > img:hover {
+    transform: scale(1.03);
+}
+
+.grid-containerA {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+    max-width: 1160px;
+    margin: 0 auto 24px;
+}
+
+.grid-containerA > section {
+    padding: 24px;
+    font-size: clamp(1rem, 1.3vw, 1.15rem);
+    border-radius: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.grid-containerA > section:hover {
+    transform: translateY(-4px);
+    border-color: rgba(216, 180, 254, 0.4);
+    box-shadow: 0 16px 36px rgba(77, 58, 129, 0.35);
+}
+
+.grid-containerB {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    max-width: 1160px;
+    margin: 0 auto 24px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.grid-containerB > div1,
+.grid-containerB > div2 {
+    padding: 24px;
+    border-radius: 22px;
+    text-align: center;
+    font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.25s ease;
+}
+
+.grid-containerB > div1:hover,
+.grid-containerB > div2:hover {
+    transform: translateY(-3px);
+    border-color: rgba(216, 180, 254, 0.35);
+}
+
+.disclaimer {
+    color: #cbd5e1;
+    text-align: center;
+    margin: 28px auto 0;
+    padding: 20px;
+    max-width: 960px;
+    font-size: 0.92rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+button {
+    background: linear-gradient(135deg, rgba(155, 0, 232, 0.72), rgba(109, 40, 217, 0.72));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #ffffff;
+    padding: 12px 20px;
+    border: 1px solid rgba(216, 180, 254, 0.35);
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.98rem;
+    font-weight: 600;
+    font-family: inherit;
+    margin-top: 8px;
+    box-shadow: 0 4px 16px rgba(155, 0, 232, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.2s ease,
+                background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, rgba(171, 31, 245, 0.9), rgba(124, 58, 237, 0.9));
+    border-color: rgba(233, 213, 255, 0.65);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(155, 0, 232, 0.45);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+a {
+    color: #e9d5ff;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
